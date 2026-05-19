@@ -105,7 +105,3 @@ python test_enhancements.py
 ## 配置代码位置
 
 敏感项集中在 `pension_agent/config/settings.py`，默认值为空，**必须**通过环境变量提供后才能连接数据库或调用大模型。
-
-## 赛题原文
-
-竞赛平台完整说明见 `CONTEST.md`。
